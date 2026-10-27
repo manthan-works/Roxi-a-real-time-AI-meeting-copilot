@@ -1,4 +1,22 @@
-# 🎙️ Roxi — AI Meeting Interpreter
+<h1 align="center">🎙️ Roxi — AI Meeting Interpreter</h1>
+
+<p align="center"><b>Real-time AI meeting copilot for macOS: live transcription, multi-agent insights and an adaptive-RAG assistant — while the meeting is still happening.</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white">
+  <img src="https://img.shields.io/badge/Tauri_v2-24C8DB?style=flat-square&logo=tauri&logoColor=white">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white">
+  <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square">
+  <img src="https://img.shields.io/badge/AssemblyAI-2545D3?style=flat-square">
+</p>
+
+<p align="center">
+  <img src="docs/assets/roxi-home.png" alt="Roxi start screen" width="85%">
+</p>
+
 
 Roxi is a real-time, desktop AI meeting copilot built for macOS. It listens to both your microphone and system audio, provides live streaming transcription, detects speakers, and generates real-time meeting insights (plain-English explanations, action items, risks, and suggested replies). 
 
