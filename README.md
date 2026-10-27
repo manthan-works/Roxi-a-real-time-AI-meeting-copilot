@@ -25,6 +25,14 @@ It also includes an **Ask Roxi** RAG chat pane that answers questions across you
 
 ---
 
+## 🏗️ Architecture
+
+<p align="center">
+  <img src="docs/assets/roxi-architecture.svg" alt="Roxi architecture: audio capture, multi-agent pipeline, adaptive RAG" width="100%">
+</p>
+
+---
+
 ## 🛠️ Tech Stack
 
 - **Frontend**: React 18, TypeScript, Tailwind CSS, Vite
